@@ -24,7 +24,13 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
  
   Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
   
-  Title:        Multiple and adaptive importance sampling schemes for Bayesian inference
+  Title : Multiple and adaptive importance sampling schemes for Bayesian inference
+
+* 24 July 2019, 11-12pm, 303-310
+
+  Speaker : [Swen Kuh](https://www.cbe.anu.edu.au/about/staff-directory/?profile=Fui%20Swen-Kuh), Research School of Finance, Actuarial Studies and Statistics, The Australian National University, Aus
+
+  Title : Latent socio-economic health and causal modelling
 
 * 8 August 2019, 11-12pm, 303-310
 

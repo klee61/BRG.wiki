@@ -11,20 +11,16 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 
 | Date | Presenter| Topic | Note|
 | ------------- | ------------- | ------------- | ------------- |
-| 30 Jul 2019 |Kate Lee|Gibbs ABC|https://arxiv.org/abs/1906.04347 and https://arxiv.org/abs/1905.13599 | 
+| 30 Jul 2019 |Kate Lee|Gibbs ABC (JC)|https://arxiv.org/abs/1906.04347 and https://arxiv.org/abs/1905.13599 | 
 | 13 Aug 2019 |Renate Meyer|||
 | 27 Aug 2019 |Brandon Brewer|||
 | 17 Sept 2019 |Beatrix Jones||| 
 | 1 Oct 2019 |Patricio M. Russel|||
 | 15 Oct 2019 |||| 
 
-## Seminars 
+Note that (JC) means a journal club.
 
-* 3 July 2019, 11-12pm, 303-310
- 
-  Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
-  
-  Title : Multiple and adaptive importance sampling schemes for Bayesian inference
+## Upcoming seminars 
 
 * 24 July 2019, 11-12pm, 303-310
 
@@ -44,4 +40,10 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 
   Title : 
 
+## Past seminars 
 
+* 3 July 2019, 11-12pm, 303-310
+ 
+  Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
+  
+  Title : Multiple and adaptive importance sampling schemes for Bayesian inference

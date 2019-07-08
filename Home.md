@@ -9,13 +9,13 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 * Dates: Tuesday, 22 July - 21 October 2019
 * Room: 301-411
 
-| Date | Presenter| Topic | Material |
+| Date | Presenter| Topic | Note|
 | ------------- | ------------- | ------------- | ------------- |
-| 30 Jul 2019 ||||
-| 13 Aug 2019 ||||
-| 27 Aug 2019 ||||
-| 17 Sept 2019 |||| 
-| 1 Oct 2019 ||||
+| 30 Jul 2019 |Kate Lee|Gibbs ABC|https://arxiv.org/abs/1906.04347 and https://arxiv.org/abs/1905.13599 | 
+| 13 Aug 2019 |Renate Meyer|||
+| 27 Aug 2019 |Brandon Brewer|||
+| 17 Sept 2019 |Beatrix Jones||| 
+| 1 Oct 2019 |Patricio M. Russel|||
 | 15 Oct 2019 |||| 
 
 ## Seminars 

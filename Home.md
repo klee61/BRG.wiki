@@ -6,7 +6,7 @@ A congenial network of folk eager to understand and share Bayesian ideas.
 
 Below is the schedule for the upcoming bi-weekly meetings of the BRG research group.
 * Time:12-1pm
-* Dates: Tuesday, 22 July - 21 October 2019
+* Dates: Tuesday, 22 July - 29 October 2019
 * Room: 301-411
 
 | Date | Presenter| Topic | Note|
@@ -16,7 +16,8 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 27 Aug 2019 |Patricio M. Russel|||
 | 17 Sept 2019 |Brandon Brewer||| 
 | 1 Oct 2019 |Beatrix Jones|||
-| 15 Oct 2019 |David Welch||| 
+| 15 Oct 2019 | ||| 
+| 29 Oct 2019 |David Welch||| 
 
 Note that (JC) means a journal club.
 

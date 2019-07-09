@@ -16,7 +16,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 27 Aug 2019 |Patricio M. Russel|||
 | 17 Sept 2019 |Brandon Brewer||| 
 | 1 Oct 2019 |Beatrix Jones|||
-| 15 Oct 2019 | ||| 
+| 15 Oct 2019 |Oliver Stevenson||| 
 | 29 Oct 2019 |David Welch||| 
 
 Note that (JC) means a journal club.

@@ -11,7 +11,8 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 
 | Date | Presenter| Topic | Note|
 | ------------- | ------------- | ------------- | ------------- |
-| 30 Jul 2019 |Kate Lee|Gibbs ABC (JC)|https://arxiv.org/abs/1906.04347 and https://arxiv.org/abs/1905.13599 | 
+| 30 Jul 2019 | |Welcome| | 
+| 6 Aug 2019 |Kate Lee|Gibbs ABC (JC)|https://arxiv.org/abs/1906.04347 and https://arxiv.org/abs/1905.13599 | 
 | 13 Aug 2019 |Renate Meyer|||
 | 27 Aug 2019 |Patricio M. Russel|||
 | 17 Sept 2019 |Brendon Brewer||| 

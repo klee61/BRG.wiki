@@ -30,11 +30,11 @@ Note that (JC) means a journal club.
 
   Title : Latent socio-economic health and causal modelling
 
-* 8 August 2019, 11-12pm, 303-310
+* 7 August 2019, 11-12pm, 303-310
 
   Speaker : [Beatrix Jones](https://www.stat.auckland.ac.nz/people/mjon106), Department of Statistics, UoA
 
-  Title : 
+  Title : Longitudinal analysis of dietary patterns
 
 * 28 August 2019, 11-12pm, 303-310
   

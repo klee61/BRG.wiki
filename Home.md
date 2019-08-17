@@ -14,7 +14,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 30 Jul 2019 | |Welcome| | 
 | 6 Aug 2019 |Kate Lee|Gibbs ABC (JC)|https://arxiv.org/abs/1906.04347 and https://arxiv.org/abs/1905.13599 | 
 | 13 Aug 2019 |Renate Meyer|On consistency in Bayesian nonparametrics with a focus on spectral density estimation|https://projecteuclid.org/euclid.ba/1540865702|
-| 27 Aug 2019 |Patricio M. Russel|||
+| 27 Aug 2019 |Patricio M. Russel|Spectral density estimation using P-spline priors |https://arxiv.org/abs/1905.01832|
 | 17 Sept 2019 |Brendon Brewer||| 
 | 1 Oct 2019 |Beatrix Jones|||
 | 15 Oct 2019 |Oliver Stevenson||| 

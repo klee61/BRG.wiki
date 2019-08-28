@@ -36,11 +36,11 @@ Note that (JC) means a journal club.
 
   Title : Longitudinal analysis of dietary patterns
 
-* 28 August 2019, 11-12pm, 303-310
+* 28 August 2019, 11-12pm, 303-310 - cancelled
   
   Speaker : [Geoff Nicholls](http://www.stats.ox.ac.uk/~nicholls/), Department of Statistics, University of Oxford, UK
 
-  Title : 
+
 
 ## Past seminars 
 

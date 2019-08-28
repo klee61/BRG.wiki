@@ -22,7 +22,13 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 
 Note that (JC) means a journal club.
 
-## Upcoming seminars 
+## Seminars 
+
+* 3 July 2019, 11-12pm, 303-310
+ 
+  Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
+  
+  Title : Multiple and adaptive importance sampling schemes for Bayesian inference
 
 * 24 July 2019, 11-12pm, 303-310
 
@@ -40,12 +46,3 @@ Note that (JC) means a journal club.
   
   Speaker : [Geoff Nicholls](http://www.stats.ox.ac.uk/~nicholls/), Department of Statistics, University of Oxford, UK
 
-
-
-## Past seminars 
-
-* 3 July 2019, 11-12pm, 303-310
- 
-  Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
-  
-  Title : Multiple and adaptive importance sampling schemes for Bayesian inference

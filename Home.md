@@ -16,7 +16,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 13 Aug 2019 |Renate Meyer|On consistency in Bayesian nonparametrics with a focus on spectral density estimation|https://projecteuclid.org/euclid.ba/1540865702|
 | 27 Aug 2019 |Patricio M. Russel|Spectral density estimation using P-spline priors |https://arxiv.org/abs/1905.01832|
 | 17 Sept 2019 |Brendon Brewer|The number of rotational components in M31's globular cluster population, or, how I got into Nature with a regression model|coming soon| 
-| 1 Oct 2019 |Beatrix Jones|||
+| 1 Oct 2019 |Beatrix Jones||Decoupled Shrinkage and Selection for Factor Models|
 | 15 Oct 2019 |Oliver Stevenson||| 
 | 29 Oct 2019 |David Welch||| 
 

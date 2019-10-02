@@ -17,7 +17,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 27 Aug 2019 |Patricio M. Russel|Spectral density estimation using P-spline priors |https://arxiv.org/abs/1905.01832|
 | 17 Sept 2019 |Brendon Brewer|The number of rotational components in M31's globular cluster population, or, how I got into Nature with a regression model|coming soon| 
 | 1 Oct 2019 |Beatrix Jones|Decoupled Shrinkage and Selection for Factor Models||
-| 15 Oct 2019 |Oliver Stevenson||| 
+| 15 Oct 2019 |Oliver Stevenson|Batting and bowling with Bayes: modelling the career trajectories of professional cricket players||https://arxiv.org/abs/1908.11490 
 | 29 Oct 2019 |David Welch||| 
 
 Note that (JC) means a journal club.

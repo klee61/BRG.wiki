@@ -19,7 +19,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 1 Oct 2019 |Beatrix Jones|Decoupled Shrinkage and Selection for Factor Models||
 | 15 Oct 2019 |Oliver Stevenson|Batting and bowling with Bayes: modelling the career trajectories of professional cricket players|https://arxiv.org/abs/1908.11490|
 | 29 Oct 2019 |David Welch|Cancelled|| 
-| 12 Nov 2019 |John Siryj|303-310, 1-2pm|| 
+| 12 Nov 2019 |John Siryj|How to optimally quantify the uncertainty of the stepping-stone sampling estimate|303-310, 1-2pm| 
 
 Note that (JC) means a journal club.
 

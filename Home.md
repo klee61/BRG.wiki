@@ -23,19 +23,13 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 
 Note that (JC) means a journal club.
 
-## Seminars 
+## Seminars
 
-* 3 July 2019, 11-12pm, 303-310
- 
-  Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
+* 23 January 2020, 11-12pm, 303-B05
   
-  Title : Multiple and adaptive importance sampling schemes for Bayesian inference
-
-* 24 July 2019, 11-12pm, 303-310
-
-  Speaker : [Swen Kuh](https://www.cbe.anu.edu.au/about/staff-directory/?profile=Fui%20Swen-Kuh), Research School of Finance, Actuarial Studies and Statistics, The Australian National University, Aus
-
-  Title : Latent socio-economic health and causal modelling
+  Speaker : [Kevin H. Knuth] (http://knuthlab.rit.albany.edu)
+  
+  Title : Measures, Probabilities, and Quantum Mechanics
 
 * 7 August 2019, 11-12pm, 303-310
 
@@ -43,7 +37,15 @@ Note that (JC) means a journal club.
 
   Title : Longitudinal analysis of dietary patterns
 
-* 28 August 2019, 11-12pm, 303-310 - cancelled
+* 24 July 2019, 11-12pm, 303-310
+
+  Speaker : [Swen Kuh](https://www.cbe.anu.edu.au/about/staff-directory/?profile=Fui%20Swen-Kuh), Research School of Finance, Actuarial Studies and Statistics, The Australian National University, Aus
+
+  Title : Latent socio-economic health and causal modelling
+
+* 3 July 2019, 11-12pm, 303-310
+ 
+  Speaker : [Victor Elvira](https://victorelvira.github.io/), School of Engineering, IMT Lille Douai, France
   
-  Speaker : [Geoff Nicholls](http://www.stats.ox.ac.uk/~nicholls/), Department of Statistics, University of Oxford, UK
+  Title : Multiple and adaptive importance sampling schemes for Bayesian inference
 

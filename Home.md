@@ -14,8 +14,8 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 10 March 2020 | Yixuan Liu |  |
 | 24 March 2020 |Chaitanya Joshi | | 
 | 7 April 2020 | | |
-| 5 August 2020 | | |
-| 19 August 2020 | | | 
+| 5 May 2020 | | |
+| 19 May 2020 | | | 
 | 2 June 2020 | | |
 
 Note that (JC) means a journal club.

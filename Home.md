@@ -13,8 +13,8 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | ------------- | ------------- | ------------- | ------------- |
 | 10 March 2020 | Yixuan Liu |  |
 | 24 March 2020 |Chaitanya Joshi | | 
-| 7 April 2020 | | |
-| 5 May 2020 | | |
+| 7 April 2020 |Kate Lee| |
+| 5 May 2020 |Earo Wang| |
 | 19 May 2020 | | | 
 | 2 June 2020 | | |
 

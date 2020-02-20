@@ -15,7 +15,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | 24 March 2020 |Chaitanya Joshi | | 
 | 7 April 2020 |Kate Lee| |
 | 5 May 2020 |Earo Wang| |
-| 19 May 2020 | | | 
+| 19 May 2020 | Matt Edwards | | 
 | 2 June 2020 | | |
 
 Note that (JC) means a journal club.

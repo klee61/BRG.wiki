@@ -2,7 +2,7 @@ Welcome to the Bayesianz Research Group (BRG) wiki!
 
 A congenial network of folk eager to understand and share Bayesian ideas. 
 
-## Meetings  
+## Meetings, Year 2020
 
 Below is the schedule for the upcoming bi-weekly meetings of the BRG research group.
 * Time: 2-3pm

@@ -12,7 +12,7 @@ Below is the schedule for the upcoming bi-weekly meetings of the BRG research gr
 | Date | Presenter| Topic | Note|
 | ------------- | ------------- | ------------- | ------------- |
 | 10 March 2020 | Yixuan Liu | Robust Bayesian Analysis of Multivariate Time Series |
-| 24 March 2020 |Chaitanya Joshi | | 
+| 24 March 2020 |Chaitanya Joshi | Duality between the Approximate Bayesian Methods and Prior Robustness| 
 | 7 April 2020 |Kate Lee| |
 | 5 May 2020 |Earo Wang| |
 | 19 May 2020 | Matt Edwards | | 

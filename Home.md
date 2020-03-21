@@ -7,16 +7,16 @@ A congenial network of folk eager to understand and share Bayesian ideas.
 Below is the schedule for the upcoming bi-weekly meetings of the BRG research group.
 * Time: 2-3pm
 * Dates: Tuesday, 2 March - 22 June 2020
-* Room: 303-610
+* Room: 303-610 
 
 | Date | Presenter| Topic | Note|
 | ------------- | ------------- | ------------- | ------------- |
 | 10 March 2020 | Yixuan Liu | Robust Bayesian Analysis of Multivariate Time Series |
-| 24 March 2020 |Chaitanya Joshi | Duality between the Approximate Bayesian Methods and Prior Robustness| 
-| 7 April 2020 |Kate Lee| |
-| 5 May 2020 |Earo Wang| |
-| 19 May 2020 | Matt Edwards | | 
-| 2 June 2020 | | |
+| 24 March 2020 |Chaitanya Joshi | Duality between the Approximate Bayesian Methods and Prior Robustness (postponed)| 
+| 7 April 2020 |Kate Lee| (postponed)|
+| 5 May 2020 |Earo Wang| (postponed)|
+| 19 May 2020 | Matt Edwards | (postponed)| 
+| 2 June 2020 | | (postponed)|
 
 Note that (JC) means a journal club.
 

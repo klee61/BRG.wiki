@@ -6,7 +6,7 @@ A congenial network of folk eager to understand and share Bayesian ideas.
 
 Below is the schedule for the upcoming meetings of the BRG research group.
 * Time: 1-2pm
-* Dates: Thursday, 10 August - late October 2020
+* Dates: Thursday, 10 August - October 2020
 * Room: 303-610 
 
 | Date | Presenter| Topic| 

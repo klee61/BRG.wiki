@@ -17,6 +17,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|TBA|
 | 1 October 2020 | Daniel Kowal (Rice University, US) |TBA|
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|TBA|
+| 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
 
 
 ## Seminars

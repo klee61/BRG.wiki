@@ -22,7 +22,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 
 ## Seminars
 
-#### 26 August 2020, Chaitanya Joshi
+### 26 August 2020, Chaitanya Joshi
 
 Chaitanya is a senior lecturer at the Waikato University. His research interests primarily include Computational Bayesian inference, Statistical modelling/Bayesian modelling. https://www.waikato.ac.nz/staff-profiles/people/cjoshi
 
@@ -32,7 +32,7 @@ Chaitanya is a senior lecturer at the Waikato University. His research interests
 
 
 
-#### 13 August 2020, Mark Fiecas
+### 13 August 2020, Mark Fiecas
 
 Mark is an assistant professor, Division of Biostatistics, University of Minnesota. The focus of his research is to understand the structure and function of the human brain through the use of imaging technology. His research focuses on functional connectivity, imaging genetics and time series analysis. https://med.umn.edu/bio/stroke-study-research-team-1/mark-fiecas
 

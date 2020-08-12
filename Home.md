@@ -19,6 +19,8 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|TBA|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
 
+Subscribe/unsubscribe the BRG emailing list from [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
+
 
 ## Seminars
 

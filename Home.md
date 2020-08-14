@@ -25,7 +25,7 @@ Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland
 
 #### Monte Carlo & Quasi-Monte Carlo Methods (10-14 August 2020) https://mcqmc20.web.ox.ac.uk/
 
-Plenary speaks talks are available [here](https://media.ed.ac.uk/playlist/dedicated/51612401/1_0z0wec2z/1_wehvx54q).
+Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedicated/51612401/1_0z0wec2z/1_wehvx54q).
 
 #### Bernoulli-IMS One World Symposium (24-28 August 2020) https://www.wc2020.org/
 

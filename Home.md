@@ -12,7 +12,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | Date | Presenter| Topic| 
 | ------------- | ------------- | ------------- |
 | 13 August 2020 | Mark Fiecas (University of Minnesota, US) | Spectral and heritability analysis of EEG time series data using a nested Dirichlet process|
-| 26 August 2020 (11-12pm, 303-310) |Chaitanya Joshi (University of Waikato, NZ) | Duality between the Approximate Bayesian Methods and Prior Robustness |
+| postponed  |Chaitanya Joshi (University of Waikato, NZ) | Duality between the Approximate Bayesian Methods and Prior Robustness |
 | 3 September 2020 | Brendon Brewer (UoA) | TBA |
 | 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|TBA|
 | 1 October 2020 | Daniel Kowal (Rice University, US) |TBA|
@@ -31,7 +31,7 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 
 ## Seminars
 
-### 26 August 2020, Chaitanya Joshi
+### postponed, Chaitanya Joshi
 
 Chaitanya is a senior lecturer at the Waikato University. His research interests primarily include Computational Bayesian inference, Statistical modelling/Bayesian modelling. https://www.waikato.ac.nz/staff-profiles/people/cjoshi
 

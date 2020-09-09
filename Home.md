@@ -14,7 +14,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 13 August 2020 | Mark Fiecas (University of Minnesota, US) | Spectral and heritability analysis of EEG time series data using a nested Dirichlet process|
 | postponed  |Chaitanya Joshi (University of Waikato, NZ) | Duality between the Approximate Bayesian Methods and Prior Robustness |
 | 3 September 2020 | Brendon Brewer (UoA) | Cancelled |
-| 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|TBA|
+| 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|Use of model reparametrization to improve variational Bayes|
 | 1 October 2020 | Daniel Kowal (Rice University, US) |TBA|
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|TBA|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
@@ -31,13 +31,14 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 
 ## Seminars
 
-### postponed, Chaitanya Joshi
+### 24 September 2020, Linda. S. L. Tan 
 
-Chaitanya is a senior lecturer at the Waikato University. His research interests primarily include Computational Bayesian inference, Statistical modelling/Bayesian modelling. https://www.waikato.ac.nz/staff-profiles/people/cjoshi
+Lindais a Assistant Professor of the Department of Statistics and Applied Probability, National University of Singapore. 
+http://blog.nus.edu.sg/lindatan/
 
-**Title:** Duality between the Approximate Bayesian Methods and Prior Robustness
+**Title:** Use of model reparametrization to improve variational Bayes
 
-**Abstract:** In this paper, we show that there is a link between approximate Bayesian methods and prior robustness. We show that what is typically recognized as an approximation to the likelihood, either due to the simulated data as in the Approximate Bayesian Computation (ABC) methods or due to the functional approximation to the likelihood, can instead also be viewed upon as an implicit exercise in prior robustness. We first define two new classes of priors for the cases where the sufficient statistics is available, establish their mathematical properties and show, for a simple illustrative example, that these classes of priors can also be used to obtain the posterior distribution that would be obtained by implementing ABC.  We then generalize and define two further classes of priors that are applicable in very general scenarios; one where the sufficient statistics is not available and another where the likelihood is approximated using a functional approximation. We then discuss the interpretation, elicitation and computational aspects of the classes proposed here. These classes establish the duality between approximate Bayesian inference and prior robustness for a wide category of Bayesian inference methods.
+**Abstract:** We propose using model reparametrization to improve variational Bayes inference for hierarchical models whose variables can be classified as global (shared across observations) or local (observation specific). Posterior dependence between local and global variables is minimized by applying an invertible affine transformation on the local variables. The functional form of this transformation is deduced by approximating the posterior distribution of each local variable conditional on the global variables by a Gaussian density via a second order Taylor expansion. Variational Bayes inference for the reparametrized model is then obtained using stochastic approximation. Our approach can be readily extended to large datasets via a divide and recombine strategy. Using generalized linear mixed models, we demonstrate that reparametrized variational Bayes (RVB) provides improvements in both accuracy and convergence rate compared to state of the art Gaussian variational approximation methods
 
 
 

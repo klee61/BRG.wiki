@@ -15,7 +15,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | postponed  |Chaitanya Joshi (University of Waikato, NZ) | Duality between the Approximate Bayesian Methods and Prior Robustness |
 | 3 September 2020 | Brendon Brewer (UoA) | Cancelled |
 | 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|Use of model reparametrization to improve variational Bayes|
-| 1 October 2020 | Daniel Kowal (Rice University, US) |TBA|
+| 1 October 2020 | Daniel Kowal (Rice University, US) |Bayesian functional regression for prediction and variable selection|
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|TBA|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
 | 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|TBA|
@@ -33,9 +33,18 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 
 ## Seminars
 
+### 1 October 2020, Daniel Kowal 
+
+Dr. Kowal is a Dobelman Family Assistant Professor of the Rice University. His research area includes statistical methodology and algorithms for massive data sets with complex dependence structures, such as functional, time series, and spatial data. 
+
+**Title:** Bayesian functional regression for prediction and variable selection
+
+**Abstract:** As high-resolution monitoring and measurement systems generate vast quantities of complex and highly correlated data, functional data analysis has become increasingly vital for many scientific, medical, business, and industrial applications. Functional data are typically high dimensional, highly correlated, and may be measured concurrently with other variables of interest. In the presence of such complexity, Bayesian models are appealing: they can accommodate multiple sources of dependence concurrently, such as multivariate observations, covariates, and time-ordering, and provide full uncertainty quantification via the posterior distribution. However, key challenges remain: constructing scalable algorithms, providing sufficient modeling flexibility alongside much-needed regularization, and producing accurate predictions of functional data. In this talk, I will present new Bayesian models and algorithms for high-dimensional and dynamic functional regression. These methods are motivated by two applications: (1) selecting which—if any—items from a sleep questionnaire are predictive of intraday physical activity and (2) using dynamic macroeconomic variables to forecast interest rate curves. Model implementations are available in an R package at GitHub.com/drkowal/dfosr.
+
+
 ### 24 September 2020, Linda. S. L. Tan 
 
-Lindais a Assistant Professor of the Department of Statistics and Applied Probability, National University of Singapore. 
+Dr Tan is a Assistant Professor of the Department of Statistics and Applied Probability, National University of Singapore. 
 http://blog.nus.edu.sg/lindatan/
 
 **Title:** Use of model reparametrization to improve variational Bayes

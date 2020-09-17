@@ -42,6 +42,7 @@ https://profiles.rice.edu/faculty/daniel-kowal
 
 **Abstract:** As high-resolution monitoring and measurement systems generate vast quantities of complex and highly correlated data, functional data analysis has become increasingly vital for many scientific, medical, business, and industrial applications. Functional data are typically high dimensional, highly correlated, and may be measured concurrently with other variables of interest. In the presence of such complexity, Bayesian models are appealing: they can accommodate multiple sources of dependence concurrently, such as multivariate observations, covariates, and time-ordering, and provide full uncertainty quantification via the posterior distribution. However, key challenges remain: constructing scalable algorithms, providing sufficient modeling flexibility alongside much-needed regularization, and producing accurate predictions of functional data. In this talk, I will present new Bayesian models and algorithms for high-dimensional and dynamic functional regression. These methods are motivated by two applications: (1) selecting which—if any—items from a sleep questionnaire are predictive of intraday physical activity and (2) using dynamic macroeconomic variables to forecast interest rate curves. Model implementations are available in an R package at GitHub.com/drkowal/dfosr.
 
+Meeting link: https://auckland.zoom.us/j/97233604751
 
 ### 24 September 2020, Linda. S. L. Tan 
 

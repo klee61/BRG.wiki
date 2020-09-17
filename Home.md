@@ -36,6 +36,7 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 ### 1 October 2020, Daniel Kowal 
 
 Dr. Kowal is a Dobelman Family Assistant Professor of the Rice University. His research area includes statistical methodology and algorithms for massive data sets with complex dependence structures, such as functional, time series, and spatial data. 
+https://profiles.rice.edu/faculty/daniel-kowal
 
 **Title:** Bayesian functional regression for prediction and variable selection
 

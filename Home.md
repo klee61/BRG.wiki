@@ -16,7 +16,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 3 September 2020 | Brendon Brewer (UoA) | Cancelled |
 | 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|Use of model reparametrization to improve variational Bayes|
 | 1 October 2020 | Daniel Kowal (Rice University, US) |Bayesian functional regression for prediction and variable selection|
-| 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|TBA|
+| 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|Subsampling MCMC: Bayesian inference for large data problems|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
 | 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|TBA|
 | 19 November 2020 | Lauren Kennedy (Monash University, Aus)|TBA|
@@ -32,6 +32,18 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 #### Bernoulli-IMS One World Symposium (24-28 August 2020) https://www.wc2020.org/
 
 ## Seminars
+
+### 8 October 2020, Matias Quiroz
+
+Dr Quiroz is a lecturer of the School of Mathematical and Physical Sciences at the University of Technology Sydney. His research interests lie in the area of Bayesian Statistics and particularly Bayesian computations, such as Monte Carlo methods and variational Bayes.
+
+https://www.uts.edu.au/staff/matias.quiroz
+
+**Title:** Subsampling MCMC: Bayesian inference for large data problems
+
+**Abstract:** Subsampling MCMC: Bayesian inference for large data problems.
+Abstract: This talk reviews our work on subsampling MCMC, a posterior sampling algorithm to speed up inference for large datasets by combining i) data subsampling and ii) the pseudo-marginal Metropolis-Hastings framework. I will outline the general methodology and discuss some recent developments that have enabled the method to i) produce ''exact'' inference, ii) be applied to more complex datasets, and iii) use more efficient likelihood estimators.
+
 
 ### 1 October 2020, Daniel Kowal 
 

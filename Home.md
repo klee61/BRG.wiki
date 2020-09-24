@@ -35,9 +35,7 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 
 ### 8 October 2020, Matias Quiroz
 
-Dr Quiroz is a lecturer of the School of Mathematical and Physical Sciences at the University of Technology Sydney. His research interests lie in the area of Bayesian Statistics and particularly Bayesian computations, such as Monte Carlo methods and variational Bayes.
-
-https://www.uts.edu.au/staff/matias.quiroz
+Dr Quiroz is a lecturer of the School of Mathematical and Physical Sciences at the University of Technology Sydney. His research interests lie in the area of Bayesian Statistics and particularly Bayesian computations, such as Monte Carlo methods and variational Bayes. https://www.uts.edu.au/staff/matias.quiroz
 
 **Title:** Subsampling MCMC: Bayesian inference for large data problems
 

@@ -18,6 +18,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 1 October 2020 | Daniel Kowal (Rice University, US) |Bayesian functional regression for prediction and variable selection|
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|Subsampling MCMC: Bayesian inference for large data problems|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
+| 22 October 2020 | Eric Thrane (Monash University, Aus)|TBA|
 | 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|TBA|
 | 19 November 2020 | Lauren Kennedy (Monash University, Aus)|TBA|
 

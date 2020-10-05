@@ -17,7 +17,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 24 September 2020 |Tan Siew Li (National University of Singapore, Singapore)|Use of model reparametrization to improve variational Bayes|
 | 1 October 2020 | Daniel Kowal (Rice University, US) |Bayesian functional regression for prediction and variable selection|
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|Subsampling MCMC: Bayesian inference for large data problems|
-| 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|TBA|
+| 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|To summarise or not to summarise: A comparison of likelihood-free methods with and without summary statistics|
 | 22 October 2020 | Eric Thrane (Monash University, Aus)|TBA|
 | 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|TBA|
 | 19 November 2020 | Lauren Kennedy (Monash University, Aus)|TBA|
@@ -33,6 +33,15 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 #### Bernoulli-IMS One World Symposium (24-28 August 2020) https://www.wc2020.org/
 
 ## Seminars
+
+### 15 October 2020, Chris Drovandi
+
+Dr Chris Drovandi is an Associate Professor in the School of Mathematical Sciences at the Queensland University of Technology (QUT), Aus. His research interests are in Bayesian algorithms for complex models, optimal Bayesian experimental design methods and the translation of Bayesian methods across many disciplines.
+
+**Title:** To summarise or not to summarise: A comparison of likelihood-free methods with and without summary statistics
+
+**Abstract:** Likelihood-free methods are useful for parameter estimation of complex simulable models with intractable likelihood functions. Such models are prevalent in many disciplines including genetics, biology, ecology and cosmology. Likelihood-free methods avoid explicit likelihood evaluation by finding parameter values of the model that generate data close to the observed data. The general consensus has been that it is most efficient to compare datasets on the basis of a low dimensional informative summary statistic, sacrificing information loss for reduced dimensionality. More recently, researchers have explored various approaches for efficiently comparing empirical distributions in the likelihood-free context in an effort to avoid data summarisation. Here I will present some preliminary results comparing likelihood-free methods with and without data summarisation.  This is joint work with David Frazier.   
+
 
 ### 8 October 2020, Matias Quiroz
 

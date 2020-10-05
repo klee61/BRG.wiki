@@ -36,7 +36,7 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 
 ### 15 October 2020, Chris Drovandi
 
-Dr Chris Drovandi is an Associate Professor in the School of Mathematical Sciences at the Queensland University of Technology (QUT), Aus. His research interests are in Bayesian algorithms for complex models, optimal Bayesian experimental design methods and the translation of Bayesian methods across many disciplines.
+Dr Chris Drovandi is an Associate Professor in the School of Mathematical Sciences at the Queensland University of Technology (QUT), Aus. His research interests are in Bayesian algorithms for complex models, optimal Bayesian experimental design methods and the translation of Bayesian methods across many disciplines. https://staff.qut.edu.au/staff/c.drovandi
 
 **Title:** To summarise or not to summarise: A comparison of likelihood-free methods with and without summary statistics
 

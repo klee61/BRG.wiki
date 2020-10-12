@@ -18,7 +18,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 1 October 2020 | Daniel Kowal (Rice University, US) |Bayesian functional regression for prediction and variable selection|
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|Subsampling MCMC: Bayesian inference for large data problems|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|To summarise or not to summarise: A comparison of likelihood-free methods with and without summary statistics|
-| 22 October 2020 | Eric Thrane (Monash University, Aus)|TBA|
+| 22 October 2020 | Eric Thrane (Monash University, Aus)|The population properties of binary black holes with Bayesian hierarchical modelling |
 | 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|TBA|
 | 19 November 2020 | Lauren Kennedy (Monash University, Aus)|TBA|
 
@@ -33,6 +33,15 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 #### Bernoulli-IMS One World Symposium (24-28 August 2020) https://www.wc2020.org/
 
 ## Seminars
+
+### 22 October 2020, Eric Thrane  
+
+Prof Eric Thrane is a professor at Monash University in the School of Physics and Astronomy. His research interest includes the astrophysical inference using data from gravitational-wave observatories to answer questions such as: how do compact binaries form, what is the fate of massive stars, what is the nature of matter at the highest possible densities? https://users.monash.edu.au/~erict/
+
+**Title:** The population properties of binary black holes with Bayesian hierarchical modelling
+
+**Abstract:** Bayesian inference finds elegant application in gravitational-wave astronomy thanks to the clear predictions of general relativity and the great simplicity with which gravitational-wave sources can be described. Gravitational-wave astronomers use Bayesian inference to solve a variety of problems, for example, to determine the masses of merging black holes and to work out the neutron star equation of state, which governs how matter behaves at the highest possible densities. As the catalog of gravitational-wave signals has grown to dozens, it is increasingly fruitful to apply the Bayesian method of hierarchical modelling to study the population properties of black holes and neutron stars. In this talk, which is pitched for a mixed audience of statisticians and physicists, I will discuss some of the most exciting discoveries from the field of gravitational-wave astronomy, and highlight how hierarchical modelling is used to answer emerging questions about the fate of massive stars and how black holes merge.
+
 
 ### 15 October 2020, Chris Drovandi
 

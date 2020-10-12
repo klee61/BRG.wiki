@@ -71,8 +71,6 @@ https://profiles.rice.edu/faculty/daniel-kowal
 
 **Abstract:** As high-resolution monitoring and measurement systems generate vast quantities of complex and highly correlated data, functional data analysis has become increasingly vital for many scientific, medical, business, and industrial applications. Functional data are typically high dimensional, highly correlated, and may be measured concurrently with other variables of interest. In the presence of such complexity, Bayesian models are appealing: they can accommodate multiple sources of dependence concurrently, such as multivariate observations, covariates, and time-ordering, and provide full uncertainty quantification via the posterior distribution. However, key challenges remain: constructing scalable algorithms, providing sufficient modeling flexibility alongside much-needed regularization, and producing accurate predictions of functional data. In this talk, I will present new Bayesian models and algorithms for high-dimensional and dynamic functional regression. These methods are motivated by two applications: (1) selecting which—if any—items from a sleep questionnaire are predictive of intraday physical activity and (2) using dynamic macroeconomic variables to forecast interest rate curves. Model implementations are available in an R package at GitHub.com/drkowal/dfosr.
 
-Meeting link: https://auckland.zoom.us/j/97233604751
-
 ### 24 September 2020, Linda. S. L. Tan 
 
 Dr Tan is a Assistant Professor of the Department of Statistics and Applied Probability, National University of Singapore. 
@@ -81,8 +79,6 @@ http://blog.nus.edu.sg/lindatan/
 **Title:** Use of model reparametrization to improve variational Bayes
 
 **Abstract:** We propose using model reparametrization to improve variational Bayes inference for hierarchical models whose variables can be classified as global (shared across observations) or local (observation specific). Posterior dependence between local and global variables is minimized by applying an invertible affine transformation on the local variables. The functional form of this transformation is deduced by approximating the posterior distribution of each local variable conditional on the global variables by a Gaussian density via a second order Taylor expansion. Variational Bayes inference for the reparametrized model is then obtained using stochastic approximation. Our approach can be readily extended to large datasets via a divide and recombine strategy. Using generalized linear mixed models, we demonstrate that reparametrized variational Bayes (RVB) provides improvements in both accuracy and convergence rate compared to state of the art Gaussian variational approximation methods
-
-Meeting link: https://auckland.zoom.us/j/98517239097
 
 
 ### 13 August 2020, Mark Fiecas
@@ -93,4 +89,3 @@ Mark is an assistant professor, Division of Biostatistics, University of Minneso
 
 **Abstract:** In this talk, we will analyze the spectral features of resting-state EEG time series data collected from twins enrolled in the Minnesota Twin Family Study (MTFS). Our goal is to calculate the heritability of the spectral features of the resting EEG data. Due to the twin design of the MTFS, the time series will have similar underlying characteristics across individuals. To account for this, we develop a Bayesian nonparametric modeling approach for estimating the spectral densities of the EEG data. In our methodology, we use Bernstein polynomials and a Dirichlet process (DP) to estimate each subject-specific spectral density. In order to estimate the spectral densities for the entire sample, we nest this model using a nested DP process. Thus, the top level DP clusters individuals with similar spectral densities and the bottom-level dependent DP fits a functional curve to the individuals within that cluster. We then extract relevant spectral features from the estimates of the spectral densities and estimate their heritability. This is joint work with Dr. Brian Hart (UnitedHealthGroup), Dr. Michele Guindani (UC Irvine), and Dr. Stephen Malone (Univ. of Minnesota).
 
-Meeting link: https://auckland.zoom.us/j/96962166186?pwd=UGhTZUpiT1cwT1NsL0F5Q2ZNdExqZz09 

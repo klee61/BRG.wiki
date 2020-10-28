@@ -34,7 +34,7 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 
 ## Seminars
 
-### 112 November 2020, Andrew Holbrook  
+### 12 November 2020, Andrew Holbrook  
 
 Dr Holbrook is a Assistant Professor in the department of biostatistics, University of California, Los Angeles. His research interest includes Bayesian statistics (theory and methods) and hierarchical modelling, computational statistics and high-performance computing, spatial epidemiology, Alzheimer’s disease. https://ph.ucla.edu/faculty/holbrook
 

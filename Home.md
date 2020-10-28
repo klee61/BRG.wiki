@@ -19,7 +19,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 8 October 2020 | Matias Quiroz (University of Technology Sydney, Aus)|Subsampling MCMC: Bayesian inference for large data problems|
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|To summarise or not to summarise: A comparison of likelihood-free methods with and without summary statistics|
 | 22 October 2020 | Eric Thrane (Monash University, Aus)|The population properties of binary black holes with Bayesian hierarchical modelling |
-| 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|TBA|
+| 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|Bayes in the time of Big Data |
 | 19 November 2020 | Lauren Kennedy (Monash University, Aus)|TBA|
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
@@ -33,6 +33,15 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 #### Bernoulli-IMS One World Symposium (24-28 August 2020) https://www.wc2020.org/
 
 ## Seminars
+
+### 112 November 2020, Andrew Holbrook  
+
+Dr Holbrook is a Assistant Professor in the department of biostatistics, University of California, Los Angeles. His research interest includes Bayesian statistics (theory and methods) and hierarchical modelling, computational statistics and high-performance computing, spatial epidemiology, Alzheimer’s disease. https://ph.ucla.edu/faculty/holbrook
+
+**Title:** Bayes in the time of Big Data
+
+**Abstract:** Big Bayes is the computationally intensive co-application of big data and large, expressive Bayesian models for the analysis of complex phenomena in scientific inference and statistical learning. Standing as an example, Bayesian multidimensional scaling (MDS) can help scientists learn viral trajectories through space and time, but its computational burden prevents its wider use. Crucial MDS model calculations scale quadratically in the number of observations. We mitigate this limitation through massive parallelization using multi-core central processing units, instruction-level vectorization and graphics processing units (GPUs). Fitting the MDS model using Hamiltonian Monte Carlo, GPUs can deliver more than 100-fold speedups over serial calculations and thus extend Bayesian MDS to a big data setting. To illustrate, we employ Bayesian MDS to infer the rate at which different seasonal influenza virus subtypes use worldwide air traffic to spread around the globe. We examine 5392 viral sequences and their associated 14 million pairwise distances arising from the number of commercial airline seats per year between viral sampling locations. To adjust for shared evolutionary history of the viruses, we implement a phylogenetic extension to the MDS model and learn that subtype H3N2 spreads most effectively, consistent with its epidemic success relative to other seasonal influenza subtypes.
+
 
 ### 22 October 2020, Eric Thrane  
 

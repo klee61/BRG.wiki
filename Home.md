@@ -20,7 +20,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 15 October 2020 | Chris Drovandi (Queensland University of Technology, Aus)|To summarise or not to summarise: A comparison of likelihood-free methods with and without summary statistics|
 | 22 October 2020 | Eric Thrane (Monash University, Aus)|The population properties of binary black holes with Bayesian hierarchical modelling |
 | 12 November 2020 | Andrew Holbrook (University of California, Los Angeles, US)|Bayes in the time of Big Data |
-| 19 November 2020 | Lauren Kennedy (Monash University, Aus)|TBA|
+| 19 November 2020 | Lauren Kennedy (Monash University, Aus)|Using structured priors to partially pool survey cells with MRP|
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
 
@@ -33,6 +33,15 @@ Plenary speakers talks are available [here](https://media.ed.ac.uk/playlist/dedi
 #### Bernoulli-IMS One World Symposium (24-28 August 2020) https://www.wc2020.org/
 
 ## Seminars
+
+### 19 November 2020, Lauren Kennedy  
+
+Dr Kennedy is a lecturer at Monash University (Aus) in Business Analytics. Her research interests broadly focus on the use of statistical techniques to draw insights from data that is given from people. Data from people has several broad issues of measurement, non response, and heterogeneity, and so her research is focussed on understanding these issues. Another areas of interest is developing surveys and experiments to understand aspects of human behaviour and experience. She is particularly interested in how priors impact the generalizations we make with our data.  https://research.monash.edu/en/persons/lauren-kennedy
+
+**Title:** Using structured priors to partially pool survey cells with MRP
+
+**Abstract:** Multilevel-regression and poststratification is a survey methodology used to model the relationship of demographics to a particular outcome, and then use this prediction to make population estimates. Unlike raking type methods, one benefit of this technique is to partially pool information between cells. Previously the partial pooling has normally been through random effects, which doesn't take into account the underlying structure of many demographic variables. We use simulation studies to explore the benefit of structured priors the AR(1) and spatial modelling and demonstrate their efficacy on non-representative US survey data. We show that structured prior distributions offer absolute bias reduction and variance reduction for posterior MRP estimates.
+
 
 ### 12 November 2020, Andrew Holbrook  
 

@@ -11,7 +11,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 
 | Date | Presenter| Topic| 
 | ------------- | ------------- | ------------- |
-| 28 April| Rohitash Chandra | TBN|
+| 28 April| Rohitash Chandra (UNSW, Aus) | TBN|
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
 

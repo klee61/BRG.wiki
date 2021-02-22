@@ -12,7 +12,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | Date | Presenter| Topic| 
 | ------------- | ------------- | ------------- |
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | TBN|
-| 28 April| Rohitash Chandra (UNSW, Aus) | TBN|
+| 28 April| Rohitash Chandra (University of New South Wales, Aus) | TBN|
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | TBN|
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 

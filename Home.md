@@ -17,6 +17,9 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
 
+## Free virtual conferences!
+#### 2021 World Meeting of the International Society for Bayesian Analysis (28 June - 2 Jul)
+https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
 TBN

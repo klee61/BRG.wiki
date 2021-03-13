@@ -23,7 +23,8 @@ https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
 
-31 March 2021. Suhasini Subba Rao
+### 31 March 2021. Suhasini Subba Rao
+
 Prof Subba Rao is a professor at Texas A&M University in the Department of Statistics. Her research interest includes time series, nonstationary processes, nonlinear processes, recursive online algorithms, spatio-temporal models.
 https://www.stat.tamu.edu/~suhasini/
 

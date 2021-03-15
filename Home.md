@@ -14,6 +14,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | Reconciling the Gaussian and Whittle Likelihood|
 | 28 April| Rohitash Chandra (University of New South Wales, Aus) | TBN|
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | TBN|
+| 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | TBN|
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
 

@@ -12,7 +12,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | Date | Presenter| Topic| 
 | ------------- | ------------- | ------------- |
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | Reconciling the Gaussian and Whittle Likelihood|
-| 28 April| Rohitash Chandra (University of New South Wales, Aus) | TBN|
+| 28 April| Rohitash Chandra (University of New South Wales, Aus) | Revisiting Bayesian deep learning with advancements in MCMC|
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | TBN|
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | TBN|
 | 9 June| Jon Wakefield (University of Washington, US) | TBN|
@@ -24,6 +24,15 @@ Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland
 https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
+
+### 28 April 2021. Rohitash Chandra 
+
+Dr Rohitash Chandra is a Senior Lecturer in Data Science at the UNSW School of Mathematics and Statistics. Dr Chandra has built a program of research encircling methodologies and applications of artificial intelligence; particularly in areas of Bayesian deep learning, neuro-evolution, Bayesian inference via MCMC, climate extremes, landscape and reef evolution models, and mineral exploration.  Dr Chandra has been developing novel methods for machine learning inspired by neural systems and learning behaviour that include transfer and multi-task learning, with the goal of developing modular deep learning methods. The current focus has been on Bayesian deep learning with a focus on recurrent, convolutional, and graph neural networks, with application to language models involving sentiment analysis and COVID-19. More information: https://research.unsw.edu.au/people/dr-rohitash-chandra
+
+Title :  Revisiting Bayesian deep learning with advancements in MCMC
+
+Abstract : The application of Bayesian inference for deep learning remains limited due to the computational requirements of the Markov Chain Monte Carlo (MCMC) methods. Recent advances in parallel computing and advanced proposal schemes in sampling, such as incorporating gradients has provided the potential for Bayesian deep learning methods to be implemented. Deep learning models, such as convolutional neural networks, have long been applied to image and multi-media tasks, particularly those with structured data. There has also been attention to unstructured data that can be represented via graphs. These types of data are often found in health and medicine, social networks, and research data repositories. Graph convolutional neural networks have recently gained attention in the field of deep learning that takes advantage of graph-based data representation with automatic feature extraction via convolutions.  This seminar provides a roadmap from the inception, implementation to the execution of Bayesian deep learning methods that begin with simple neural networks and extends to deep learning models that feature autoencoders and graph-based convolutional neural works.  It will also feature a discussion on Bayesian recurrent neural networks, including long-short-term memory (LSTM) networks and implementation for Bayesian Transformer networks for language modelling. 
+
 
 ### 31 March 2021. Suhasini Subba Rao
 

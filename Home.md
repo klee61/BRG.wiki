@@ -14,6 +14,8 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | Reconciling the Gaussian and Whittle Likelihood|
 | 28 April| Rohitash Chandra (University of New South Wales, Aus) | Revisiting Bayesian deep learning with advancements in MCMC|
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | TBN|
+| 21 May*| Murray Aitkin (The University of Melbourne, Aus) | TBN|
+|  | 2-3pm, MLT1/303-G23|  |
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | TBN|
 | 9 June| Jon Wakefield (University of Washington, US) | TBN|
 

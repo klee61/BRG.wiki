@@ -29,7 +29,6 @@ https://events.stat.uconn.edu/ISBA2021/
 ### 12 May 2011, Edward Cripps
 
 Dr Edward Cripps is a senior lecturer in the Department of Mathematics and Statistics, University of Western Australia.  His research interests are in Bayesian spatio-temporal analyses, mixture models and the integration of physical and probabilistic models. His primary applications are toward environmental, meteorological and oceanographic processes and their influence on engineering decision making  and  resource management. 
-
 https://research-repository.uwa.edu.au/en/persons/edward-cripps
 
 Title : Climate inference on daily rainfall on the Australian Continent

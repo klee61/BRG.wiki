@@ -13,7 +13,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | ------------- | ------------- | ------------- |
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | Reconciling the Gaussian and Whittle Likelihood|
 | 28 April| Rohitash Chandra (University of New South Wales, Aus) | Revisiting Bayesian deep learning with advancements in MCMC|
-| 12 May| Edward Cripps (The University of Western Australia, Aus) | TBN|
+| 12 May| Edward Cripps (The University of Western Australia, Aus) | Climate inference on daily rainfall on the Australian Continent |
 | 21 May (2-3pm, MLT1/303-G23)| Murray Aitkin (The University of Melbourne, Aus) | TBN|
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | TBN|
 | 9 June| Jon Wakefield (University of Washington, US) | TBN|
@@ -25,6 +25,15 @@ Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland
 https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
+
+### 12 May 2011, Edward Cripps
+
+Dr Edward Cripps is a senior lecturer in the Department of Mathematics and Statistics, University of Western Australia.  His research interests are in Bayesian spatio-temporal analyses, mixture models and the integration of physical and probabilistic models. His primary applications are toward environmental, meteorological and oceanographic processes and their influence on engineering decision making  and  resource management. 
+
+Title : Climate inference on daily rainfall on the Australian Continent
+
+Abstract : Daily precipitation has an enormous impact on human activity, and the study of how it varies over time and space, and what global indicators influence it, is of paramount importance to Australian agriculture. We analyze over 294 million daily rainfall measurements since 1876, spanning 17,606 sites across continental Australia. The data are also complex containing a large amount of zeros, fat tailed continuous components and many missing values. We propose a Bayesian hierarchical mixture model that accommodates mixed discrete-continuous data and embed spatio-temporal dependencies within a mixture-of- experts framework. A parallel and distributed Markov chain Monte Carlo sampler is developed which scales the model to large data sets. We present examples of posterior inference on the mixture weights, monthly intensity levels, offsite prediction of the effects of climate drivers and long-term rainfall trends across the entire continent. 
+
 
 ### 28 April 2021. Rohitash Chandra 
 

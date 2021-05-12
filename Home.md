@@ -14,7 +14,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | Reconciling the Gaussian and Whittle Likelihood|
 | 28 April| Rohitash Chandra (University of New South Wales, Aus) | Revisiting Bayesian deep learning with advancements in MCMC|
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | Climate inference on daily rainfall on the Australian Continent |
-| 21 May (2-3pm, MLT1)| Murray Aitkin (The University of Melbourne, Aus) | Statistical Modelling and Machine Learning, and their conflicting philosophical bases.|
+| 21 May (2-3pm, MLT1)| Murray Aitkin (The University of Melbourne, Aus) | Statistical Modelling and Machine Learning, and their conflicting philosophical bases|
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | Consensus Monte Carlo and Variational Algorithms for Bayesian Nonparametric Models |
 | 2 June| Chaitanya Joshi (University of Waikato) | A new class of priors for Bayesian sensitivity analysis |
 | 9 June| Jon Wakefield (University of Washington, US) | TBN|
@@ -29,6 +29,13 @@ https://events.stat.uconn.edu/ISBA2021/
 
 ### 21 May 2011 (2-3pm, MLT1/303-G23), Murray Aitkin
 
+Dr Murray Aitkin [BSc DSc PhD Syd] is a Professorial Fellow in the Department of Psychology, University of Melbourne. He has held chairs of statistics at Lancaster, where he was foundation Director of the Centre for Applied Statistics, and at Newcastle-upon-Tyne and Tel Aviv, and research chairs in Australia and the UK. He has held several visiting research posts at the Educational Testing Service, and has been a senior statistics consultant to the US National Center for Education Statistics since 2000, initially as Chief Statistician for the Education Statistics Services Institute of the American Institutes for Research, and subsequently as an adviser on statistical issues in the National Assessment of Educational Progress. His interests are wide, spanning psychometrics, social and medical statistics, statistical computing and foundational theories of statistical inference
+https://researchers.ms.unimelb.edu.au/~maitkin/
+
+Title : Statistical Modelling and Machine Learning, and their conflicting philosophical bases
+
+Abstract : The Data Science/Big Data/Machine Learning era is upon us. Some Statistics departments are morphing into Data Science departments. The new era is focussed on flexibility and innovation, not on models and likelihood. In this process the history of these developments has become obscure.
+This talk traces these developments back to the arguments between Fisher and Neyman over the roles of models and likelihood in statistical inference. For many flexible model-free analyses there is a model-based analysis in the background. We illustrate with examples of the bootstrap and smoothing.
 
 
 ### 12 May 2011, Edward Cripps

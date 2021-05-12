@@ -14,8 +14,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 31 March| Suhasini Subba Rao (TEXAS A&M UNIVERSITY, US) | Reconciling the Gaussian and Whittle Likelihood|
 | 28 April| Rohitash Chandra (University of New South Wales, Aus) | Revisiting Bayesian deep learning with advancements in MCMC|
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | Climate inference on daily rainfall on the Australian Continent |
-| 21 May| Murray Aitkin (The University of Melbourne, Aus) | Statistical Modelling and Machine Learning, and their conflicting philosophical bases.|
-| (2-3pm, MLT1/303-G23)|||
+| 21 May (2-3pm, MLT1)| Murray Aitkin (The University of Melbourne, Aus) | Statistical Modelling and Machine Learning, and their conflicting philosophical bases.|
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | Consensus Monte Carlo and Variational Algorithms for Bayesian Nonparametric Models |
 | 2 June| Chaitanya Joshi (University of Waikato) | A new class of priors for Bayesian sensitivity analysis |
 | 9 June| Jon Wakefield (University of Washington, US) | TBN|
@@ -27,6 +26,10 @@ Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland
 https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
+
+### 21 May 2011 (2-3pm, MLT1/303-G23), Murray Aitkin
+
+
 
 ### 12 May 2011, Edward Cripps
 

@@ -27,6 +27,15 @@ https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
 
+### 26 May 2011, Yang Ni
+
+Dr Yang Ni is an Assistant Professor in the Department of Statistics, Texas A&M University. His research areas include graphical models (Esp. Causal Structural Learning), Bayesian Nonparametrics, big data computation and machine learning. https://web.stat.tamu.edu/~yni/
+
+Title: Consensus Monte Carlo and Variational Algorithms for Bayesian Nonparametric Models 
+
+Abstract: Dirichlet process mixture model is by far the most commonly used Bayesian nonparametric model. Scaling it up to large datasets is however a long-standing challenge. In this talk, I will present two heuristic parallel computation algorithms (consensus Monte Carlo and consensus variation Bayes) that can scale Dirichlet process mixture model up to almost 1 million data points. Due to the simplicity and embarrassingly parallel nature of the proposed algorithms, they are straightforward to implement and widely applicable beyond Dirichlet process mixture models.  
+
+
 ### 21 May 2011 (2-3pm, MLT1/303-G23), Murray Aitkin
 
 Dr Murray Aitkin [BSc DSc PhD Syd] is a Professorial Fellow in the Department of Psychology, University of Melbourne. He has held chairs of statistics at Lancaster, where he was foundation Director of the Centre for Applied Statistics, and at Newcastle-upon-Tyne and Tel Aviv, and research chairs in Australia and the UK. He has held several visiting research posts at the Educational Testing Service, and has been a senior statistics consultant to the US National Center for Education Statistics since 2000, initially as Chief Statistician for the Education Statistics Services Institute of the American Institutes for Research, and subsequently as an adviser on statistical issues in the National Assessment of Educational Progress. His interests are wide, spanning psychometrics, social and medical statistics, statistical computing and foundational theories of statistical inference

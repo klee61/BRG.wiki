@@ -33,7 +33,7 @@ Dr Yang Ni is an Assistant Professor in the Department of Statistics, Texas A&M 
 
 Title: Consensus Monte Carlo and Variational Algorithms for Bayesian Nonparametric Models 
 
-Abstract: Dirichlet process mixture model is by far the most commonly used Bayesian nonparametric model. Scaling it up to large datasets is however a long-standing challenge. In this talk, I will present two heuristic parallel computation algorithms (consensus Monte Carlo and consensus variation Bayes) that can scale Dirichlet process mixture model up to almost 1 million data points. Due to the simplicity and embarrassingly parallel nature of the proposed algorithms, they are straightforward to implement and widely applicable beyond Dirichlet process mixture models.  
+Abstract: Dirichlet process mixture model is by far the most commonly used Bayesian nonparametric model. Scaling it up to large datasets is however a long-standing challenge. In this talk, I will present two heuristic parallel computation algorithms (consensus Monte Carlo and consensus variational Bayes) that can scale Dirichlet process mixture model up to almost 1 million data points. Due to the simplicity and embarrassingly parallel nature of the proposed algorithms, they are straightforward to implement and widely applicable beyond Dirichlet process mixture models.  
 
 
 ### 21 May 2011 (2-3pm, MLT1/303-G23), Murray Aitkin

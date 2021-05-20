@@ -16,7 +16,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 12 May| Edward Cripps (The University of Western Australia, Aus) | Climate inference on daily rainfall on the Australian Continent |
 | 21 May (2-3pm, MLT1)| Murray Aitkin (The University of Melbourne, Aus) | Statistical Modelling and Machine Learning, and their conflicting philosophical bases|
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | Consensus Monte Carlo and Variational Algorithms for Bayesian Nonparametric Models |
-| 2 June| Chaitanya Joshi (University of Waikato) | A new class of priors for Bayesian sensitivity analysis |
+| 2 June| Chaitanya Joshi (University of Waikato) | On a new class of prior distributions to account for sampling uncertainty |
 | 9 June| Jon Wakefield (University of Washington, US) | TBN|
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 

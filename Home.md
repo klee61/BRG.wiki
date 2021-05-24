@@ -27,6 +27,17 @@ https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
 
+### 2 June 2011, Chaitanya Joshi
+
+Dr Chaitanya Joshi is a senior lecturer in the Department of Mathematics and Statistics, University of Waikato. His interests primarily include Computational Bayesian inference, Statistical modelling/Bayesian modelling. https://www.waikato.ac.nz/staff-profiles/people/cjoshi
+
+
+Title: On a new class of prior distributions to account for sampling uncertainty.
+
+Abstract: We exploit the duality between the prior distribution and the likelihood function to derive a new class of prior distributions. We establish the mathematical properties of this class and the conditions under which ordering can be established for a multi-dimensional parameter space.
+This class of priors can be used to account not only for the mis-specification of the prior distributions, but more importantly, to account for the sampling uncertainty (not likelihood). We show how this sensitivity analysis can be performed using a standard MCMC procedure for any model whose likelihood (or functional approximation thereof) is available in a closed form and illustrate using examples. We also discuss how the proposed class is connected to the main ideas behind the approximate Bayesian computation (ABC) class of methods. For this reason, we choose to call the new class of prior distributions as the ABC class of prior distributions. Finally we close by sketching further possible extensions to this work. This is Joint work with Fabrizio Ruggeri.
+
+
 ### 26 May 2011, Yang Ni
 
 Dr Yang Ni is an Assistant Professor in the Department of Statistics, Texas A&M University. His research areas include graphical models (Esp. Causal Structural Learning), Bayesian Nonparametrics, big data computation and machine learning. https://web.stat.tamu.edu/~yni/

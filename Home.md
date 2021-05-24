@@ -17,7 +17,7 @@ Below is the schedule for the upcoming meetings of the BRG research group.
 | 21 May (2-3pm, MLT1)| Murray Aitkin (The University of Melbourne, Aus) | Statistical Modelling and Machine Learning, and their conflicting philosophical bases|
 | 26 May| Yang Ni (TEXAS A&M UNIVERSITY, US) | Consensus Monte Carlo and Variational Algorithms for Bayesian Nonparametric Models |
 | 2 June| Chaitanya Joshi (University of Waikato) | On a new class of prior distributions to account for sampling uncertainty |
-| 9 June| Jon Wakefield (University of Washington, US) | TBN|
+| 9 June| Jon Wakefield (University of Washington, US) | Small Area Estimation in Low- and Middle-Income Countries |
 
 Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland.ac.nz/sympa/subscribe/brg-stat). 
 
@@ -26,6 +26,15 @@ Subscribe/unsubscribe the BRG emailing list [here](https://list.science.auckland
 https://events.stat.uconn.edu/ISBA2021/
 
 ## Seminars
+
+### 9 June 2011, Jon Wakefield
+
+Prof Jon Wakefield is a professor of Statistics and Biostatistics at the University of Washington. Wakefield's research interests include Spatial epidemiology, spatial demography, small area estimation, estimating under-5 mortality in a low and medium income countries context, hierarchical models for survey data, space-time models for infectious disease data, ecological inference for non-infectious and infectious disease data, the links between Bayes and frequentist procedures. https://stat.uw.edu/about-us/people/jon-wakefield
+
+Title: Small Area Estimation in Low- and Middle-Income Countries 
+
+Abstract: The under-five mortality rate (U5MR) is a key barometer of the health of a nation. Unfortunately, many people living in low- and middle-income countries are not covered by civil registration systems. This makes estimation of the U5MR, particularly at the subnational level, difficult. In this talk, I will describe models that have been developed to produce the official United Nations (UN) subnational U5MR estimates in 22 countries. Estimation is based on household surveys, which use stratified, two-stage cluster sampling. I will describe a range of area- and unit-level models and describe the rationale for the modeling we carry out. Data sparsity in time and space is a key challenge, and smoothing models are vital. I will discuss the advantages and disadvantages of discrete and continuous spatial models, in the context of estimation at the scale at which health interventions are made. Other issues that will be touched upon include: design-based versus model-based inference; reproducibility through software availability; and working with the UN to produce estimates. 
+
 
 ### 2 June 2011, Chaitanya Joshi
 

@@ -1,7 +1,6 @@
-Here is the timetable outlining the upcoming seminar.
+Here is the timetable outlining the upcoming seminar in Sem2, 2023.
 
-| Date | Presenter| Topic| 
-| ------------- | ------------- | ------------- |
+| Date | Presenter| Topic | 
 | 23 Aug| Mauren Porciuncula (Federal University of Rio Grande, Brazil) | Teaching knowledge, playfulness, student protagonism, social justice, interdisciplinarity| 
 | 25 Sept| David Nott (National University of Singapore)| TBA | 
 | 1 Oct| Sarah Marshall (AUT)| TBA | 

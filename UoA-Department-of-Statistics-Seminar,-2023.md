@@ -4,6 +4,7 @@ Here is the timetable outlining the upcoming seminar in Sem2, 2023.
 |--------|------|-----|
 | 23 Aug (3pm)| Mauren Porciuncula (Federal University of Rio Grande, Brazil) | Teaching knowledge, playfulness, student protagonism, social justice, interdisciplinarity| 
 | 18 Oct (11am)| Kim-Anh Le Cao  (University of Melbourne)| TBA | 
+| 25 Oct (11am)| Nuwan (Waikato University)| TBA | 
 | 25 Oct (3pm)| David Nott (National University of Singapore)| TBA | 
 | 1 Nov (11am)| Tamara Broderick (Massachusetts Institute of Technology)| TBA | 
 | 1 Nov (2pm)| Sarah Marshall (AUT)| TBA | 

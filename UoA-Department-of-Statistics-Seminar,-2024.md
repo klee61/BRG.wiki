@@ -2,7 +2,7 @@ Here is the timetable outlining the upcoming seminar for 2024.
 
 | Date | Location | Presenter |
 |--------|------|-----|
-| 31 Jan (11am)| TBA |John Marshall (University of California, Berkeley) 
+| 31 Jan (3pm)| TBA |John Marshall (University of California, Berkeley) 
 ||| https://publichealth.berkeley.edu/people/john-marshall/
 | 21 Feb (11am)| TBA |Riccardo Mogre (Durham University)  
 ||| https://www.durham.ac.uk/business/our-people/riccardo-mogre/

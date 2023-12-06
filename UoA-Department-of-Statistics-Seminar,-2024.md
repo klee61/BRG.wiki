@@ -1,4 +1,4 @@
-Here is the timetable outlining the upcoming seminar in Sem2, 2023.
+Here is the timetable outlining the upcoming seminar in 2024.
 
 | Date | Location | Presenter |
 |--------|------|-----|

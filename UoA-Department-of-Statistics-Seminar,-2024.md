@@ -11,7 +11,7 @@ Seminars will be held in 303-310 unless the location is specified.
 ||| https://www.researchgate.net/scientific-contributions/Dongwen-Luo-2004321262
 |21 Mar (11am) | | Nichols Tierney (Telethon Kids Institute)
 ||| https://www.njtierney.com/about/
-|11 April (11am) | | Jeffrey Miller(Harvard University) 
+|18 April (11am) | | Jeffrey Miller(Harvard University) 
 ||| https://www.hsph.harvard.edu/profile/jeffrey-miller/
 
 

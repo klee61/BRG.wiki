@@ -13,6 +13,7 @@ Seminars will be held in 303-310 unless the location is specified.
 ||| https://www.njtierney.com/about/
 |18 April (11am) | | Jeffrey Miller(Harvard University) 
 ||| https://www.hsph.harvard.edu/profile/jeffrey-miller/
+|2 May (11am) | | Conor Kresin (Otago University) 
 
 
 

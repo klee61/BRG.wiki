@@ -7,7 +7,9 @@ Seminars will be held in 303-310 unless the location is specified.
 ||| https://publichealth.berkeley.edu/people/john-marshall/
 | 29 Feb (11am)|  |Norman Matloff (University of California, Berkeley) 
 ||| https://faculty.engineering.ucdavis.edu/matloff/
-|7 Mar (11am) | | Dongwen Luo (AgResearch) 
+| 3 Mar (11am)|  |Kwok-Leung Tsui (Verginia Tech) 
+||| https://www.ise.vt.edu/people/faculty/tsui.html
+| 7 Mar (11am) | | Dongwen Luo (AgResearch) 
 ||| https://www.researchgate.net/scientific-contributions/Dongwen-Luo-2004321262
 |21 Mar (11am) | | Nichols Tierney (Telethon Kids Institute)
 ||| https://www.njtierney.com/about/

@@ -3,6 +3,8 @@ Seminars will be held in 303-310 unless the location is specified.
 
 | Date | Location | Presenter |
 |--------|------|-----|
+| 31 Jan (11am)|  |Tiangang Cui (University of Sydney) 
+||| https://www.fastfins.org/
 | 31 Jan (3pm)|  |John Marshall (University of California, Berkeley) 
 ||| https://publichealth.berkeley.edu/people/john-marshall/
 | 29 Feb (11am)|  |Norman Matloff (University of California, Berkeley) 

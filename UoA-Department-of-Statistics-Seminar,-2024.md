@@ -7,6 +7,8 @@ Seminars will be held in 303-310 unless the location is specified.
 ||| https://www.fastfins.org/
 | 31 Jan (3pm)|  |John Marshall (University of California, Berkeley) 
 ||| https://publichealth.berkeley.edu/people/john-marshall/
+| 29 Feb (3pm)|  |Ollie Burke (Laboratoire des 2 infinis - Toulouse (L2IT)) 
+||| https://inspirehep.net/authors/1976434
 | 29 Feb (11am)|  |Norman Matloff (University of California, Berkeley) 
 ||| https://faculty.engineering.ucdavis.edu/matloff/
 | 4 Mar (11am)|  |Kwok-Leung Tsui (Verginia Tech) 

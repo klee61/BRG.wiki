@@ -20,7 +20,7 @@ Seminars will be held in 303-310 unless the location is specified.
 |18 April (11am) | | Jeffrey Miller(Harvard University) 
 ||| https://www.hsph.harvard.edu/profile/jeffrey-miller/
 |2 May (11am) | | Conor Kresin (Otago University) 
-|23 May (11am) | | Guimaraes DeCastro Amorim (Vanderbilt University Medical Center)
+|23 May (11am) | | Gustavo Amorim (Vanderbilt University Medical Center)
 ||| https://www.vumc.org/biostatistics/person/gustavo-amorim
 
 

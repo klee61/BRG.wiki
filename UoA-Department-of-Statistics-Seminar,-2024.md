@@ -11,7 +11,7 @@ Seminars will be held in 303-310 unless the location is specified.
 ||| https://www.ise.vt.edu/people/faculty/tsui.html
 | 7 Mar (11am) | | Dongwen Luo (AgResearch) 
 ||| https://www.researchgate.net/scientific-contributions/Dongwen-Luo-2004321262
-| 7 Mar (2pm)|  |Ollie Burke (Laboratoire des 2 infinis - Toulouse (L2IT)) 
+| 7 Mar (2pm)| 303S-561 |Ollie Burke (Laboratoire des 2 infinis - Toulouse (L2IT)) 
 ||| https://inspirehep.net/authors/1976434
 | 7 Mar (3pm)|  |Norman Matloff (University of California, Berkeley) 
 ||| https://faculty.engineering.ucdavis.edu/matloff/

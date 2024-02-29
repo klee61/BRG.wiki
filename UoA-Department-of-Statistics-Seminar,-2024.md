@@ -15,7 +15,7 @@ Seminars will be held in 303-310 unless the location is specified.
 ||| https://inspirehep.net/authors/1976434
 | 7 Mar (3pm)|  |Norman Matloff (University of California, Berkeley) 
 ||| https://faculty.engineering.ucdavis.edu/matloff/
-| 20 Mar (11am)|  |Ngaire Kerse (University of Auckland) 
+| 20 Mar (11am)| 303-257 |Ngaire Kerse (University of Auckland) 
 ||| https://profiles.auckland.ac.nz/n-kerse
 |21 Mar (11am) | | Nichols Tierney (Telethon Kids Institute)
 ||| https://www.njtierney.com/about/
